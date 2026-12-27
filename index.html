@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps</title>
+    <link rel="stylesheet" href="animate.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="img/logo.png" alt="Логотип" class="logo animate__animated animate__fadeIn">
+            <div class="header-content">
+                <div class="header-text">
+                    <h1 class="animate__animated animate__fadeInLeft">
+                        Мы Вам поможем,<br>
+                        даже если Вы этого не хотите!
+                    </h1>
+                    <p>Наша компания сама создаст для Вас дизайн,
+                    нарисует картинки и напишет код. Вам останется
+                    только оплатить счета! 😀</p>
+                    <button type="button" id="order-button">Готов заказать...</button>
+                </div>
+                <img src="img/header-img.png" alt="Телефон" class="phone">
+            </div>
+        </div>
+    </header>
+    <section class="services">
+        <div class="container">
+            <h2>Что Вам необходимо? 
+                <img src="img/f6.png" alt="Блокнот">
+            </h2>
+            <div class="services-content">
+                <div class="service-item">
+                    <img src="img/f3.png" alt="Карандаш">
+                    <h3>Что-то важное!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+                <div class="service-item">
+                    <img src="img/f4.png" alt="Воздушный шар" class="balloon">
+                    <h3>А может быть это?</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+                <div class="service-item">
+                    <img src="img/f5.png" alt="Флаг">
+                    <h3>Возможно, и это тоже!!!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="order" id="callback">
+        <div class="container">
+            <h2>Форма заказа обратного звонка</h2>
+            <form class="order-form" id="callback-form">
+                <label for="callback-name">Ваше имя</label>
+                <input type="text" id="callback-name" name="name" placeholder="Иван" required minlength="2" maxlength="50" pattern="[A-Za-zА-Яа-яЁё]+( [A-Za-zА-Яа-яЁё]+)*" title="От 2 до 50 букв и пробелов" autocomplete="name">
+                <label for="callback-email">Электронная почта</label>
+                <input type="email" id="callback-email" name="email" placeholder="ivan@example.com" required maxlength="100" autocomplete="email">
+                <label for="callback-phone">Телефон</label>
+                <input type="tel" id="callback-phone" name="phone" placeholder="+79991234567" required pattern="\+?[0-9]{10,15}" title="От 10 до 15 цифр, можно начать с +" autocomplete="tel">
+                <label for="callback-message">Расскажите о вашей IT-боли</label>
+                <textarea id="callback-message" name="message" placeholder="Опишите вашу задачу" required minlength="10" maxlength="500"></textarea>
+                <button type="submit">Спасите мой бизнес!</button>
+                <div class="form-result" id="callback-result" role="status" hidden></div>
+            </form>
+        </div>
+    </section>
+    <section class="feedback">
+        <div class="container">
+            <h2>Форма обратной связи</h2>
+            <form class="order-form feedback-form" id="feedback-form" novalidate>
+                <div class="field">
+                    <label for="feedback-name">Ваше имя</label>
+                    <input type="text" id="feedback-name" name="name" placeholder="Иван" autocomplete="name" aria-describedby="name-error">
+                    <span class="error" id="name-error" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="feedback-email">Электронная почта</label>
+                    <input type="email" id="feedback-email" name="email" placeholder="ivan@example.com" autocomplete="email" aria-describedby="email-error">
+                    <span class="error" id="email-error" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="feedback-rating">Оценка от 1 до 5</label>
+                    <input type="number" id="feedback-rating" name="rating" placeholder="5" aria-describedby="rating-error">
+                    <span class="error" id="rating-error" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="feedback-message">Ваш отзыв</label>
+                    <textarea id="feedback-message" name="message" placeholder="Напишите ваше мнение" aria-describedby="message-error"></textarea>
+                    <span class="error" id="message-error" aria-live="polite"></span>
+                </div>
+                <button type="submit">Отправить отзыв</button>
+                <div class="form-result" id="feedback-result" role="status" hidden></div>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>© Все на этом сайте защищено</p>
+            <p>БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+

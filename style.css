@@ -1,0 +1,341 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+header {
+    background: linear-gradient(120deg, #667eea, #49a3ca);
+    padding: 80px 0;
+    color: white;
+}
+.container {
+    width: 1160px;
+    margin: 0 auto;
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-text {
+    width: 450px;
+}
+.phone {
+    width: 480px;
+    margin-right: 60px;
+    animation: floating 3s ease-in-out infinite;
+}
+.header-text h1 {
+    font-size: 38px;
+    line-height: 1.25;
+    margin: 0 0 24px;
+}
+.header-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    width: 380px;
+    margin: 0 0 30px;
+}
+button {
+    background-color: #ffda38;
+    color: #333333;
+    width: 210px;
+    height: 48px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.services {
+    background-color: #f5f6f7;
+    padding: 85px 0 100px;
+    text-align: center;
+}
+.services h2 {
+    font-size: 32px;
+    margin: 0 0 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+.services h2 img {
+    width: 40px;
+}
+.services-content {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.service-item {
+    width: 270px;
+}
+.service-item img {
+    height: 60px;
+}
+.service-item h3 {
+    font-size: 20px;
+    margin: 30px 0 20px;
+}
+.service-item p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+    margin: 0;
+}
+.order {
+    background-color: #e7ebef;
+    padding: 85px 0 80px;
+    text-align: center;
+}
+.order h2 {
+    font-size: 32px;
+    margin: 0 0 65px;
+}
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 500px;
+    margin: 0 auto;
+}
+.order-form input,
+.order-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    border: 1px solid #d5d5d5;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+.order-form textarea {
+    height: 80px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+.order-form button {
+    width: 100%;
+}
+footer {
+    background: linear-gradient(120deg, #667eea, #49a3ca);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+footer p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+.animate__animated {
+    --animate-duration: 3s;
+}
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+@keyframes swinging {
+    0% {
+        transform: rotate(-15deg);
+    }
+    50% {
+        transform: rotate(15deg);
+    }
+    100% {
+        transform: rotate(-15deg);
+    }
+}
+.balloon {
+    animation: swinging 2s ease-in-out infinite;
+}
+button:hover {
+    background-color: #ffb700;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.order-form input:focus,
+.order-form textarea:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.4);
+    outline: none;
+}
+.order-form label { display: block; text-align: left; font-size: 15px; font-weight: bold; }
+.order-form { gap: 12px; }
+.order-form textarea { min-height: 100px; resize: vertical; }
+.feedback { background: #f5f6f7; padding: 75px 0 80px; text-align: center; }
+.feedback h2 { font-size: 32px; margin: 0 0 40px; }
+.field { display: flex; flex-direction: column; gap: 7px; text-align: left; }
+.error { font-size: 13px; color: #b42318; min-height: 16px; }
+.feedback-form .invalid { border-color: #b42318; background: #fff3f2; }
+.form-result { text-align: left; background: #e7f6ec; border: 1px solid #8bc7a2; color: #14532d; padding: 15px; border-radius: 5px; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+[hidden] { display: none; }
+.service-item { transition: background-color .25s, transform .25s; border-radius: 12px; padding: 20px; box-sizing: border-box; }
+.container { width: min(1160px, calc(100% - 40px)); }
+.order-form { width: min(500px, 100%); }
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1160px;
+    }
+    .header-content {
+        flex-direction: row;
+    }
+    .services-content {
+        gap: 80px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .container {
+        width: 92%;
+    }
+    header, .services, .order, .feedback {
+        padding: 65px 0;
+    }
+    .header-content {
+        gap: 24px;
+    }
+    .header-text {
+        width: 48%;
+    }
+    .header-text h1 {
+        font-size: 34px;
+    }
+    .header-text p {
+        width: 100%;
+        font-size: 17px;
+    }
+    .phone {
+        width: 45%;
+        margin: 0;
+    }
+    .services-content {
+        gap: 24px;
+    }
+    .service-item {
+        flex: 1;
+        min-width: 0;
+    }
+    .service-item p {
+        font-size: 16px;
+    }
+    .services h2, .order h2, .feedback h2 {
+        margin-bottom: 40px;
+    }
+    .order-form {
+        width: min(540px, 100%);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .container {
+        width: 90%;
+    }
+    header, .services, .order, .feedback {
+        padding: 50px 0;
+    }
+    .header-content, .services-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .header-text {
+        width: 100%;
+        text-align: center;
+    }
+    .header-text h1 {
+        font-size: 34px;
+        margin-top: 24px;
+    }
+    .header-text p {
+        width: 100%;
+        font-size: 18px;
+    }
+    .phone {
+        width: min(420px, 85%);
+        margin: 10px 0 0;
+    }
+    .services h2, .order h2, .feedback h2 {
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+    .service-item {
+        width: min(520px, 100%);
+    }
+    .service-item h3 {
+        font-size: 22px;
+    }
+    .service-item p {
+        font-size: 17px;
+    }
+    .order-form {
+        width: min(560px, 100%);
+    }
+    .order-form input, .order-form textarea, .order-form label {
+        font-size: 16px;
+    }
+    button {
+        min-height: 54px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        width: calc(100% - 32px);
+    }
+    header, .services, .order, .feedback {
+        padding: 40px 0;
+    }
+    .header-content, .services-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .header-text, .header-text p {
+        width: 100%;
+        text-align: center;
+    }
+    .header-text h1 {
+        font-size: 28px;
+        margin-top: 22px;
+    }
+    .header-text p, .service-item p {
+        font-size: 16px;
+    }
+    .phone {
+        width: min(350px, 95%);
+        margin: 10px 0 0;
+    }
+    .services h2, .order h2, .feedback h2 {
+        margin-bottom: 30px;
+        font-size: 25px;
+    }
+    .service-item {
+        width: min(340px, 100%);
+    }
+    .order-form input, .order-form textarea, .order-form label {
+        font-size: 16px;
+    }
+    button {
+        width: min(300px, 100%);
+        min-height: 52px;
+        font-size: 16px;
+    }
+    button:hover {
+        transform: none;
+    }
+    footer p {
+        overflow-wrap: anywhere;
+    }
+}
